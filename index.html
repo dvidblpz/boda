@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta property="og:title" content="¡Nuestra Boda! Sofía & Alejandro">
+<meta property="og:description" content="Te invitamos a celebrar este día tan especial con nosotros. Haz clic para abrir tu invitación.">
+<meta property="og:image" content="URL_DE_UNA_FOTO_BONITA.jpg">
+<meta property="og:url" content="EL_ENLACE_DE_TU_INVITACION">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h3 class="event-type">Nuestra Boda</h3>
+            <h1 class="names">Sofía & Alejandro</h1>
+            <p>Te invitamos a celebrar con nosotros</p>
+            <button id="open-btn" class="btn-premium">Abrir Invitación <i class="fa-solid fa-envelope-open-text"></i></button>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Canon%20in%20D%20Major.mp3" type="audio/mpeg">
+    </audio>
+
+    <main id="main-content" class="hidden">
+        <button id="music-toggle" class="floating-btn"><i class="fa-solid fa-music"></i></button>
+
+        <div id="particles-container"></div>
+
+        <section id="hero" class="glass-section parallax">
+            <div class="hero-text fade-in">
+                <h2>¡Nos Casamos!</h2>
+                <p class="frase">"El amor no se mira con los ojos, sino con el alma."</p>
+            </div>
+        </section>
+
+        <section id="countdown-section" class="fade-in">
+            <h2 class="section-title">Faltan</h2>
+            <div class="countdown-container">
+                <div class="time-box"><span id="days">00</span><p>Días</p></div>
+                <div class="time-box"><span id="hours">00</span><p>Horas</p></div>
+                <div class="time-box"><span id="minutes">00</span><p>Minutos</p></div>
+                <div class="time-box"><span id="seconds">00</span><p>Segundos</p></div>
+            </div>
+        </section>
+
+        <section id="details" class="fade-in">
+            <h2 class="section-title">Cuándo y Dónde</h2>
+            <div class="cards-container">
+                <div class="glass-card">
+                    <i class="fa-regular fa-calendar-check icon-large"></i>
+                    <h3>Ceremonia</h3>
+                    <p>Sábado, 15 de Noviembre 2026</p>
+                    <p>16:00 hrs</p>
+                    <p>Santisima Trinidad</p>
+                    <a href="https://maps.app.goo.gl/M71gZLio93NnexYR9" class="btn-outline">Ver en Mapa</a>
+                </div>
+                <div class="glass-card">
+                    <i class="fa-solid fa-champagne-glasses icon-large"></i>
+                    <h3>Recepción</h3>
+                    <p>Sábado, 15 de Noviembre 2026</p>
+                    <p>19:00 hrs</p>
+                    <p>Altum Eventos</p>
+                    <a href="https://maps.app.goo.gl/xMATpLXBVKSq3hiG8" class="btn-outline">Ver en Mapa</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="dress-code" class="fade-in">
+            <div class="glass-card full-width">
+                <h2 class="section-title">Dress Code</h2>
+                <i class="fa-solid fa-user-tie icon-large"></i>
+                <h3>Etiqueta Rigurosa / Formal</h3>
+                <p>Por favor, evita vestir de color blanco.</p>
+            </div>
+        </section>
+
+        <section id="gallery" class="fade-in">
+            <h2 class="section-title">Nuestros Momentos</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1520854221256-17451cc331bf?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');"></div>
+            </div>
+        </section>
+
+        <section id="gifts" class="fade-in">
+            <div class="glass-card full-width">
+                <h2 class="section-title">Mesa de Regalos</h2>
+                <i class="fa-solid fa-gift icon-large"></i>
+                <p>El mejor regalo es tu presencia, pero si deseas tener un detalle con nosotros:</p>
+                <div class="gift-buttons">
+                    <button class="btn-outline">Liverpool</button>
+                    <button class="btn-outline">Amazon</button>
+                    <button class="btn-outline">Cuenta Bancaria</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="rsvp" class="fade-in">
+            <div class="glass-card full-width">
+                <h2 class="section-title">Confirmar Asistencia</h2>
+                <p>Por favor, confirma antes del 1 de Noviembre</p>
+                <form id="rsvp-form">
+                    <input type="text" id="guest-name" placeholder="Tu Nombre Completo" required>
+                    <input type="number" id="guest-count" placeholder="Número de Pases (Max 2)" min="1" max="2" required>
+                    <div class="radio-group">
+                        <label><input type="radio" name="attendance" value="Sí asistiré" required> Sí, ahí estaré</label>
+                        <label><input type="radio" name="attendance" value="No podré asistir"> Lo siento, no podré asistir</label>
+                    </div>
+                    <button type="submit" class="btn-premium whatsapp-btn"><i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <p>Hecho con amor | Sofía & Alejandro 2026</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
